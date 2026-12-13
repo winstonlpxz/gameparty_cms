@@ -1,0 +1,119 @@
+.studio {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 242px;
+  gap: 24px;
+  align-items: start;
+  overflow-wrap: anywhere;
+}
+.studio form,
+.studio article,
+.studio aside {
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 22px;
+  background: var(--surface);
+  min-width: 0;
+}
+.studio h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 18px;
+  margin: 12px 0;
+}
+.studio svg,
+.studio [role="status"] {
+  color: var(--accent);
+}
+.studio textarea {
+  width: 100%;
+  min-height: 125px;
+  padding: 16px;
+  margin: 10px 0;
+  resize: vertical;
+  font-size: 16px;
+  line-height: 1.7;
+}
+.studio-actions,
+.picks {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: space-between;
+}
+.picks {
+  justify-content: flex-start;
+  margin: 15px 0;
+}
+.studio button {
+  font-size: 12px;
+  white-space: normal;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+.studio [aria-pressed="true"] {
+  background: var(--accent-soft);
+  color: var(--accent);
+  border-color: var(--accent-border);
+}
+.studio small {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.8;
+}
+.studio h3 {
+  font-size: 15px;
+  margin: 16px 0;
+  line-height: 1.6;
+}
+.studio aside {
+  padding: 15px;
+  max-height: 70vh;
+  overflow: auto;
+}
+.studio aside > button {
+  display: block;
+  width: 100%;
+  text-align: left;
+  margin: 8px 0;
+  line-height: 1.6;
+}
+.studio aside small {
+  display: block;
+  margin-top: 6px;
+}
+.plans {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(310px, 100%), 1fr));
+  gap: 14px;
+  margin-top: 16px;
+}
+.plans article {
+  font-size: 14px;
+  line-height: 1.8;
+}
+.plans section {
+  margin: 18px 0;
+  border-top: 1px solid var(--line);
+}
+.plans ol {
+  padding-left: 20px;
+}
+.plans progress {
+  width: 100%;
+  accent-color: var(--accent);
+}
+.studio [role="alert"] {
+  color: var(--rose);
+  margin-top: 12px;
+}
+@media (max-width: 1000px) {
+  .studio {
+    grid-template-columns: 1fr;
+  }
+  .studio form,
+  .studio article {
+    padding: 15px;
+  }
+}

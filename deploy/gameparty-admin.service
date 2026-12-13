@@ -1,0 +1,25 @@
+[Unit]
+Description=Gameparty configuration panel
+After=network.target
+
+[Service]
+Type=exec
+User=gameparty-admin
+Group=gameparty-admin
+WorkingDirectory=/opt/gameparty-admin/current
+Environment=NODE_ENV=production
+Environment=PUBLIC_ORIGIN=https://gameparty.lpxz.work
+Environment=DATA_DIR=/var/lib/gameparty-admin
+Environment=TRUST_PROXY=1
+ExecStart=/opt/gameparty-admin/runtime/bin/node server/index.mjs
+Restart=on-failure
+RestartSec=3
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/gameparty-admin
+
+[Install]
+WantedBy=multi-user.target

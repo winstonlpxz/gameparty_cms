@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 2,
+  "revision": 1,
+  "updatedAt": null,
+  "rules": [
+    {
+      "id": "text-fill",
+      "title": "文本生成规则",
+      "category": "文本生成",
+      "enabled": true,
+      "content": "根据输入补全聚会游戏，保持玩法清晰并明确胜负条件。"
+    },
+    {
+      "id": "text-review",
+      "title": "文本审核规则",
+      "category": "文本审核",
+      "enabled": true,
+      "content": "核对人数、玩法、时长与胜负条件，逐项给出修改意见。"
+    },
+    {
+      "id": "image-generate",
+      "title": "图片生成规则",
+      "category": "图片生成",
+      "enabled": true,
+      "content": "根据游戏玩法与角色参考图绘制聚会游戏插画。"
+    },
+    {
+      "id": "image-review",
+      "title": "图片审核规则",
+      "category": "图片审核",
+      "enabled": true,
+      "content": "检查图片是否符合游戏玩法、角色设定及画面要求。"
+    }
+  ],
+  "history": []
+}

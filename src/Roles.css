@@ -1,0 +1,40 @@
+.role-bar,.role-bar nav,.cast-options{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+.role-bar{margin-bottom:18px;font-size:13px}
+.role-bar>:first-child{margin-right:auto}
+.role-bar button[aria-pressed=true],.cast-options button[aria-pressed=true]{background:var(--accent-soft);color:var(--accent);border-color:var(--accent-border)}
+.role-grid,.role-form,.role-files{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,232px),1fr));gap:18px}
+.role-grid article{border:1px solid var(--line);border-radius:16px;background:var(--surface);overflow:hidden}
+.role-hero{position:relative;display:grid;place-items:center;height:208px}
+.role-hero>span:last-child{position:absolute;right:12px;top:12px;background:var(--surface);border-radius:14px;padding:4px 9px;font-size:11px;color:var(--secondary)}
+.portrait{display:block;overflow:hidden;border-radius:50%;width:148px;height:148px;background:#fff}
+.portrait img{width:100%;height:100%;object-fit:contain}
+.sheet-face img{width:300%;max-width:none;object-fit:cover;object-position:0 48%}
+.role-body{padding:18px;position:relative}
+.role-body small{display:block;margin:6px 0 16px;color:var(--secondary)}
+.role-body .zoom-trigger{position:absolute;right:18px;top:18px}
+.role-body .zoom-trigger img{display:block;width:52px;height:44px;object-fit:contain;border-radius:6px}
+.role-body .role-bar{margin:0}
+.role-bar i{border-radius:50%;width:18px;height:18px;border:1px solid var(--line)}
+.role-form,.role-files{margin:20px 0}
+.role-form{grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}
+.role-form input[type=color]{display:block;width:76px;height:34px;padding:3px;margin:6px 0}
+.roles-view [role=alert]{color:var(--danger)}
+.cast-options .portrait{width:40px;height:40px}
+.cast-options button{padding:6px 10px;display:grid;justify-items:center;gap:4px}
+.cast-options img{display:block}
+.cast-options .zoom-trigger img{width:56px;height:52px;object-fit:contain}
+@media(min-width:901px){.sidebar{overflow-y:auto}}
+.role-grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,188px),1fr));gap:14px}
+.role-hero{height:198px;padding-top:14px}
+.role-hero .portrait-open,.role-hero .portrait-open:hover{border:0;background:none;box-shadow:none;padding:0;border-radius:50%;cursor:zoom-in}
+.portrait{position:relative;flex-shrink:0}
+.sheet-face img{position:absolute;max-height:none;object-fit:initial;width:280%;height:auto;left:0;top:-79%}
+.face-maggie img{width:252%;left:5%;top:4%}
+.face-huanhuan img{width:244%;left:2%;top:-48%}
+.face-kongkong img{width:260%;left:7%;top:-59%}
+.face-maodou img{width:252%;left:7%;top:-42%}
+.face-xueqiu img{width:262%;left:5%;top:-19%}
+.role-body{padding:14px}
+.role-body .role-bar nav{gap:6px}
+.role-body strong,.role-body small{display:block;overflow-wrap:anywhere;max-width:64%}
+.art-dialog[open]{gap:12px}
