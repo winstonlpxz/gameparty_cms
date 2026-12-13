@@ -2,6 +2,8 @@
 
 React + TypeScript + Vite 界面，Node.js 运营服务。提供游戏管理、任务执行、人工审核、目录发布与规则配置。
 
+![局友团运营工作台首页](docs/dashboard.png)
+
 ## 启动
 
 首次使用请在模型配置中填写实际服务地址和密钥。可通过 AI_BASE_URL 指定初始网关地址。
